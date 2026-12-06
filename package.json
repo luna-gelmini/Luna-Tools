@@ -1,0 +1,10 @@
+{
+  "name": "dev.ladyluh.lunatools",
+  "displayName": "Luna Tools",
+  "version": "0.2.0",
+  "unity": "2022.3",
+  "description": "Luna's avatar rebuild toolkit: rip prep (disk script in Tools~/rip_prep.py) and in-editor fixups (Tools > Luna Tools).",
+  "author": { "name": "luna-gelmini" },
+  "license": "MIT",
+  "vpmDependencies": { "com.vrchat.avatars": ">=3.7.0" }
+}

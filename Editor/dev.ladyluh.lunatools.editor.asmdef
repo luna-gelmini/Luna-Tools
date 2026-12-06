@@ -1,0 +1,7 @@
+{
+    "name": "dev.ladyluh.lunatools.editor",
+    "rootNamespace": "LunaTools",
+    "references": ["VRC.SDK3A"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}
