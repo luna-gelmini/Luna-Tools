@@ -1,5 +1,7 @@
 # Luna Tools
 
+![Luna Tools](Documentation~/header.png)
+
 Tools for turning an avatar extracted with AssetRipper back into a working VRChat avatar project.
 Only use it on avatars you own or have the rights to.
 
@@ -56,6 +58,10 @@ Select the avatar's root object and run **Tools > Luna Tools > Rip Prep**. It:
 - Renames hashed blend shape bindings in animations back to the real shape names.
 - Fills empty playable layer slots (GoGo Loco base, action and sitting layers if installed, the
   SDK hands layer for Gesture) and gives the Gesture layer a hands-only mask.
+- Replaces a GoGo Loco that came baked into the rip with the clean GoGo Loco controllers (base,
+  action and sitting). The old controllers stay in the project.
+- Adds the GoGo Loco parameters when GoGo Loco is used, if they fit, and points the menu at the
+  package's GoGo Loco menu (repointing a ripped GoGo submenu, or adding one if there is room).
 - Converts Unity constraints to VRChat constraints (needs Modular Avatar).
 - Adds an empty clip for animator states that have none, so Write Defaults Off states don't break.
 
