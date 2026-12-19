@@ -71,3 +71,7 @@ see [QuestKit](https://github.com/luna-gelmini/QuestKit).
 ## License
 
 MIT
+
+## Support
+
+If this tool helps you, you can support me on [Ko-fi](https://ko-fi.com/luna_wolf).
